@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f6eee3">
+  <title>ЛАПОБЛОКИ · Дом</title>
+  <link rel="stylesheet" href="hub.css">
+  <link rel="stylesheet" href="assets/lapo/home.css">
+<link rel="icon" type="image/svg+xml" href="assets/lapo/brand/paw.svg"><link rel="stylesheet" href="assets/lapo/boutique.css"><link rel="stylesheet" href="assets/lapo/rewards.css"><link rel="stylesheet" href="assets/lapo/bonus.css"></head>
+<body>
+  <div class="home">
+    <section class="console">
+    <header class="topbar">
+      <div class="brand"><img id="title" alt="ЛАПОБЛОКИ" src="assets/lapo/brand/lapobloki.svg" draggable="false"></div>
+      <button type="button" class="purse" id="gift" aria-haspopup="dialog"><i class="coin" aria-hidden="true"></i><b id="coins">0</b><span id="giftDot">🎁</span></button>
+      <button id="settings" class="icon gear" type="button" aria-haspopup="dialog" aria-label="Настройки"></button>
+    </header>
+
+    <footer>
+      <div id="homeGoal" class="home-goal" aria-live="polite"></div>
+      <nav class="modes" id="modes">
+        <a class="gamebtn play" id="play" href="play.html?level=1"><i class="navicon" aria-hidden="true"></i><span class="mode-text"><span id="playTitle">Играть</span><small id="level">Уровень 1</small></span></a>
+        <a class="gamebtn endless" href="endless.html"><i class="navicon" aria-hidden="true"></i><span class="mode-text"><span id="endlessTitle">Бесконечный режим</span><small id="best">Рекорд 0</small></span></a>
+      </nav>
+      <nav class="side" id="side">
+        <a class="chip levelmap" id="levelmap" href="levels.html"></a>
+        <button class="chip" id="album" type="button" aria-haspopup="dialog"><span class="pawicon" aria-hidden="true"></span><span id="albumLabel">Котики</span><b id="count"></b></button>
+        <button class="chip" id="decor" type="button" aria-haspopup="dialog"></button>
+      </nav>
+    </footer>
+    </section>
+    <main>
+      <div id="roomArt" class="room-art" data-room="0"><div id="roomResidents" class="room-residents"></div><img id="room" hidden draggable="false" alt="" src="assets/lapo/house/yarn.webp"></div>
+      <div class="caption room-chooser"><button id="roomBack" class="icon" aria-label="Предыдущая комната">‹</button><h1 id="roomTitle">Гостиная</h1><button id="roomNext" class="icon" aria-label="Следующая комната">›</button><div id="roomDots" class="room-dots" role="group" aria-label="Комнаты"></div></div><i id="eyebrow" hidden></i>
+      <div id="fallback" hidden></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialogTitle">
+    <header class="dialog-head"><span id="purse" hidden></span><h2 id="dialogTitle"></h2><button id="close" class="icon" type="button" aria-label="Закрыть" autofocus>×</button></header>
+    <div id="dialogNotice" class="notice" role="status" hidden></div>
+    <div id="content"></div>
+  </dialog>
+  <script src="boot.js"></script><script src="data/catalog.js"></script><script src="looks.js"></script><script src="cosmetics.js"></script><script src="progress.js"></script><script src="platform/config.js"></script><script src="platform/adapters.js"></script><script src="platform/runtime.js"></script><script src="assets/lapo/hub-ui.js"></script><script src="hub.js"></script>
+<script src="assets/lapo/ui-feedback.js"></script></body>
+</html>

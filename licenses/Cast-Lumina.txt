@@ -1,0 +1,18 @@
+Мурмозаика — записанные голоса игровой коллекции, без синтезированных мяуканий, речи или музыки.
+13 новых ролей: авторский монтаж полевых кошачьих записей. Это не записи 15 разных животных.
+Два утверждённых персонажа сохранены: см. Birch-Lumina.txt и Ink-Lumina.txt.
+
+Lumina SFX v1.5.0, https://github.com/LuminaBench/lumina-sfx
+Official revision dbf1a1487fbbaa26e7335f5d3e2943219a0612c3. Lumina Open Game Audio License 1.0: см. Lumina-SFX-license.txt.
+Распространяются только привязанные к этой игре редакции. Исходная библиотека звуков, сырые записи и исходный каталог инструмента в комплект не входят.
+Использованы локальные материалы, уже расположенные в рабочем проекте:
+
+Animal - Cat Meow — Vrymaa (CC0 1.0)
+https://freesound.org/people/Vrymaa/sounds/756236/
+Kitten Hiss and Growl — TheWoodlandNomad (CC0 1.0)
+https://freesound.org/people/TheWoodlandNomad/sounds/363103/
+Cat Purr.wav — shyguy014 (CC0 1.0)
+https://freesound.org/people/shyguy014/sounds/463790/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Точная запись и редакция каждого нового дубля: sound-source/cast/{A,B}/voice-manifest.json в исходниках.

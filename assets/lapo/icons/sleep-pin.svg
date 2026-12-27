@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 70">
+<defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#acaaff"/><stop offset=".5" stop-color="#7061c3"/><stop offset="1" stop-color="#413072"/></linearGradient>
+<path id="cloud" d="M22 62C-1 62-2 34 14 29C15 9 36 2 50 14C61 7 76 17 74 31C88 44 77 62 64 62Z"/></defs>
+<use href="#cloud" stroke="#652f34" stroke-width="9"/><use href="#cloud" fill="url(#a)" stroke="#ffe2a0" stroke-width="5"/>
+<path d="M17 29Q23 10 42 15" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<path d="M23 29H41L23 49H41 M50 23H63L50 37H63" stroke="#fffae5" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>

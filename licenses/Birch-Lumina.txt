@@ -1,0 +1,14 @@
+Мурмозаика / Берёзка. Пилотная озвучка в игре.
+Engine/tool: Lumina SFX v1.5.0, https://github.com/LuminaBench/lumina-sfx
+Official revision: dbf1a1487fbbaa26e7335f5d3e2943219a0612c3
+Tool license: Lumina Open Game Audio License 1.0; this is game-specific audio embedded in a game project, not the upstream SFX library.
+No synthesized meow, human speech, music, or third-party voice service. Each vocal cue is an original game-specific performance edit of the following field recordings distributed by Lumina:
+
+Animal - Cat Meow · Vrymaa · CC0-1.0
+https://freesound.org/people/Vrymaa/sounds/756236/
+
+Cat Purr.wav · shyguy014 · CC0-1.0
+https://freesound.org/people/shyguy014/sounds/463790/
+
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+Mastered by trimming/filtering/varispeed, shaping envelopes, mono resampling. Purr seam crossfaded. See docs/qa/birch-voice-manifest.json for exact per-take provenance and SHA-256.
