@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 104">
+<defs>
+ <linearGradient id="au" x2="0" y2="1"><stop stop-color="#fff5be"/><stop offset=".18" stop-color="#ffbd36"/><stop offset=".38" stop-color="#fff3a1"/><stop offset=".59" stop-color="#ef9419"/><stop offset=".85" stop-color="#ae490b"/><stop offset="1" stop-color="#ffce59"/></linearGradient>
+ <radialGradient id="ruby" cx=".35" cy=".2" r=".8"><stop stop-color="#ff9f91"/><stop offset=".45" stop-color="#ec3c4d"/><stop offset="1" stop-color="#880e38"/></radialGradient>
+</defs>
+<g stroke="#7b350e" stroke-width="3" stroke-linejoin="round" fill="url(#au)">
+ <path d="M12 53h38v27H39v-9h-8v13H13V71h6v-8h-7z"/>
+ <rect x="3" y="43" width="157" height="18" rx="8"/>
+ <rect x="107" y="36" width="12" height="32" rx="5"/><rect x="120" y="31" width="16" height="42" rx="6"/>
+ <path d="M140 26Q143 9 170 6Q200 6 202 30Q228 52 202 74Q196 97 170 98Q143 96 140 78Q114 52 140 26Z"/>
+ <circle cx="170" cy="52" r="34" fill="url(#ruby)" stroke="#ffdc70" stroke-width="5"/>
+ <path d="M151 64q0-7 11-16q9-7 16 0q21 19 5 21q-12-5-23 0q-8 1-9-5Z"/>
+ <ellipse cx="153" cy="44" rx="5" ry="7"/><ellipse cx="164" cy="35" rx="5" ry="7"/><ellipse cx="177" cy="35" rx="5" ry="7"/><ellipse cx="188" cy="44" rx="5" ry="7"/>
+</g><path d="M10 48h90M145 21q16-15 35-10" fill="none" stroke="#fffac6" stroke-width="4" stroke-linecap="round"/>
+</svg>

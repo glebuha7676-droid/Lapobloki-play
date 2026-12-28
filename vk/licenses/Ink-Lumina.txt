@@ -1,0 +1,15 @@
+Мурмозаика / Клякса. Изолированная записанная экспериментальная озвучка в игре.
+Lumina SFX v1.5.0, https://github.com/LuminaBench/lumina-sfx
+Official revision dbf1a1487fbbaa26e7335f5d3e2943219a0612c3
+Game-specific edits of the following public-domain / CC0 field recordings; not a redistribution of the upstream sound catalog. No synthesized meows, human speech, or music.
+
+Animal - Cat Meow · Vrymaa · CC0-1.0
+https://freesound.org/people/Vrymaa/sounds/756236/
+
+Kitten Hiss and Growl · TheWoodlandNomad · CC0-1.0
+https://freesound.org/people/TheWoodlandNomad/sounds/363103/
+
+Cat Purr.wav · shyguy014 · CC0-1.0
+https://freesound.org/people/shyguy014/sounds/463790/
+
+See docs/qa/ink-voice-manifest.json for the exact cue sources and hashes. CC0: https://creativecommons.org/publicdomain/zero/1.0/

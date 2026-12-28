@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96">
+<defs>
+ <radialGradient id="warm"><stop stop-color="#fff5a2" stop-opacity=".85"/><stop offset=".28" stop-color="#ffad39" stop-opacity=".57"/><stop offset="1" stop-color="#ff8336" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glass" cx=".35" cy=".29" r=".75"><stop stop-color="white"/><stop offset=".62" stop-color="#fff8b6"/><stop offset="1" stop-color="#ff9e39"/></radialGradient>
+ <g id="bulb"><circle r="30" fill="url(#warm)"/><rect x="-3.6" y="-10" width="7.2" height="8" rx="1.5" fill="#6c3e25"/><ellipse rx="6" ry="7" fill="url(#glass)" stroke="#ffda76"/></g>
+</defs>
+<path d="M-10 3 Q142 75 366 -15" fill="none" stroke="#432222" stroke-width="3"/>
+<path d="M-10 2 Q142 74 366 -16" fill="none" stroke="#d89e4a"/>
+<use href="#bulb" transform="translate(22 24) rotate(15)"/><use href="#bulb" transform="translate(67 37) rotate(9)"/>
+<use href="#bulb" transform="translate(118 43)"/><use href="#bulb" transform="translate(174 42) rotate(-5)"/>
+<use href="#bulb" transform="translate(221 36) rotate(-9)"/><use href="#bulb" transform="translate(270 25) rotate(-15)"/>
+<use href="#bulb" transform="translate(317 11) rotate(-20)"/>
+</svg>

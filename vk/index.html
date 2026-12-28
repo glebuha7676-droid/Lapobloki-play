@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f6eee3">
+  <title>ЛАПОБЛОКИ · Дом</title>
+  <link rel="stylesheet" href="hub.css?v=650ffaad46b7">
+  <link rel="stylesheet" href="assets/lapo/home.css?v=3b1a30ba2dc7">
+<link rel="icon" type="image/svg+xml" href="assets/lapo/brand/paw.svg?v=d9a72342488f"><link rel="stylesheet" href="assets/lapo/boutique.css?v=926ce75878a5"><link rel="stylesheet" href="assets/lapo/rewards.css?v=a897a7d7a5ef"><link rel="stylesheet" href="assets/lapo/bonus.css?v=89a055d83069"><link rel="stylesheet" href="assets/lapo/finish.css?v=d92063ede953"><link rel="stylesheet" href="assets/lapo/loading.css?v=7113856bf619"></head>
+<body>
+  <div id="loader" role="status"><img src="assets/lapo/welcome.webp?v=ca6bb603f28b" alt="" fetchpriority="high"><div><b>Собираем котят…</b><i aria-hidden="true"></i><small></small></div></div><script src="welcome.js?v=28253e0c7938"></script>
+  <div class="home">
+    <section class="console">
+    <header class="topbar">
+      <div class="brand"><img id="title" alt="ЛАПОБЛОКИ" src="assets/lapo/brand/lapobloki.svg?v=4b43b60d81bb" draggable="false"></div>
+      <div class="wallet"><div class="purse"><i class="coin" aria-hidden="true"></i><b id="coins">0</b></div><button type="button" id="gift" aria-haspopup="dialog"><img src="assets/lapo/icons/daily-gift.webp?v=cc8d89d1780c" alt=""><span id="giftDot" aria-hidden="true" hidden></span></button></div>
+      <button id="settings" class="icon gear" type="button" aria-haspopup="dialog" aria-label="Настройки"></button>
+    </header>
+
+    <footer>
+      <div id="homeGoal" class="home-goal" aria-live="polite"></div>
+      <nav class="modes" id="modes">
+        <a class="gamebtn play" id="play" href="play.html?level=1"><i class="navicon" aria-hidden="true"></i><span class="mode-text"><span id="playTitle">Играть</span><small id="level">Уровень 1</small></span></a>
+        <a class="gamebtn endless locked" aria-disabled="true"><i class="navicon" aria-hidden="true"></i><span class="mode-text"><span id="endlessTitle">Бесконечный режим</span><small id="best">Рекорд 0</small></span></a>
+      </nav>
+      <nav class="side" id="side">
+        <a class="chip levelmap" id="levelmap" href="levels.html"></a>
+        <button class="chip" id="album" type="button" aria-haspopup="dialog"><span class="pawicon" aria-hidden="true"></span><span id="albumLabel">Котики</span><b id="count"></b></button>
+        <button class="chip" id="decor" type="button" aria-haspopup="dialog"></button>
+      </nav>
+    </footer>
+    </section>
+    <main>
+      <div id="roomArt" class="room-art" data-room="0"><div id="roomResidents" class="room-residents"></div><img id="room" hidden draggable="false" alt="" src="assets/lapo/house/yarn.webp?v=b0c10e442dc8"></div>
+      <div class="caption room-chooser"><button id="roomBack" class="icon" aria-label="Предыдущая комната">‹</button><h1 id="roomTitle">Гостиная</h1><button id="roomNext" class="icon" aria-label="Следующая комната">›</button><div id="roomDots" class="room-dots" role="group" aria-label="Комнаты"></div></div><i id="eyebrow" hidden></i>
+      <div id="fallback" hidden></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialogTitle">
+    <header class="dialog-head"><span id="purse" hidden></span><h2 id="dialogTitle"></h2><button id="close" class="icon" type="button" aria-label="Закрыть" autofocus>×</button></header>
+    <div id="dialogNotice" class="notice" role="status" hidden></div>
+    <div id="content"></div>
+  </dialog>
+  <script src="boot.js?v=77ef54c64e5e"></script><script src="data/catalog.js?v=9ddb2d3b0a15"></script><script src="looks.js?v=eaef03f4938f"></script><script src="cosmetics.js?v=7b3bec2bca53"></script><script src="progress.js?v=a15ca9b9fad7"></script><script src="assets/lapo/sound/cues.js?v=a041745de86e"></script><script src="assets/lapo/sound/mix.js?v=057d0eb01496"></script><script src="platform/build-target.js?v=a17541400b28"></script><script src="platform/sdk-loader.js?v=bc337a77812f"></script><script src="platform/config.js?v=41b3154781e5"></script><script src="platform/adapters.js?v=67fdd95c6fba"></script><script src="platform/runtime.js?v=7ecf0b997abc"></script><script src="assets/lapo/hub-ui.js?v=2fc048b13558"></script><script src="hub.js?v=2d9d6fc124c8"></script>
+<script src="assets/lapo/ui-feedback.js?v=08f8cbcb7a00"></script><script src="i18n/phrases.js?v=c22b2f06fdd5"></script><script src="i18n/languages.js?v=8d5aeb5a8da9"></script></body>
+</html>
