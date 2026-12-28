@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+ <defs>
+ <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#fffad5"/><stop offset=".35" stop-color="#ffc246"/><stop offset=".77" stop-color="#c1660d"/><stop offset="1" stop-color="#fff072"/></linearGradient>
+ <radialGradient id="field" cx=".4" cy=".2" r=".8"><stop stop-color="#ff9953"/><stop offset="1" stop-color="#92271d"/></radialGradient>
+ <linearGradient id="gold" x2=".2" y2="1"><stop stop-color="#fffad3"/><stop offset=".49" stop-color="#ffd94b"/><stop offset="1" stop-color="#ff971c"/></linearGradient>
+ </defs>
+ <path d="M22 63L9 111l22-8 12 16 17-44 17 44 12-16 22 8-14-48" fill="#ca3444" stroke="#791824" stroke-width="3"/>
+ <circle cx="60" cy="54" r="51" fill="url(#rim)" stroke="#9e4813" stroke-width="3"/>
+ <circle cx="60" cy="53" r="43" fill="url(#field)" stroke="#ffed88" stroke-width="3"/>
+ <g fill="url(#gold)" stroke="#86370d" stroke-width="2">
+ <path d="M60 46C50 46 46 54 37 63 26 78 39 89 51 84Q60 80 69 84C81 89 94 78 83 63C74 54 70 46 60 46Z"/>
+ <ellipse cx="46" cy="33" rx="10" ry="13" transform="rotate(-16 46 33)"/>
+ <ellipse cx="74" cy="33" rx="10" ry="13" transform="rotate(16 74 33)"/>
+ <ellipse cx="29" cy="49" rx="8" ry="11" transform="rotate(-25 29 49)"/>
+ <ellipse cx="91" cy="49" rx="8" ry="11" transform="rotate(25 91 49)"/>
+ </g><path fill="#fffddb" d="M95 4l3 13 13 3-13 3-3 14-3-14-13-3 13-3z"/>
+</svg>

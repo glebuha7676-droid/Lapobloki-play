@@ -1,1 +1,1 @@
-window.MurmPlatformBuild=Object.freeze({"mode":"vk","interstitial":{"enabled":true,"activeClock":true,"firstCompleted":11},"rewarded":{"enabled":true,"allowVK":true}});
+window.MurmPlatformBuild=Object.freeze({"mode":"vk","leaderboard":"lines","vkAppId":55003158,"interstitial":{"enabled":true,"activeClock":true,"firstCompleted":11},"rewarded":{"enabled":true,"allowVK":true}});
