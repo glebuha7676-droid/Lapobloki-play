@@ -104,7 +104,7 @@
 Этот пухляш укладывается целиком.|This chubby kitten must be placed whole.
 Все котики на своих местах.|All the kittens are in place.
 Можно навестить котиков или сыграть ещё.|Visit the kittens at home or play again.
-Переноси котят с лежанки на поле 8×8. Когда уложишь всю тройку, появятся новые фигурки.|Move kittens from the bed onto the 8×8 board. Place all three to get a new set.
+Переноси котят с лежанки на поле 7×7. Когда уложишь всю тройку, появятся новые фигурки.|Move kittens from the bed onto the 7×7 board. Place all three to get a new set.
 Полный ряд или столбец освобождает клетки. Оставшиеся части котика становятся самостоятельными котятами того же окраса. Несколько очисток подряд дают комбо.|A full row or column clears. Any remaining pieces turn into kittens with the same coat. Clear lines on consecutive moves for a combo.
 За очистку линий карандаш набирает заряд. При 100% можно выбрать котёнка на лежанке и мягко разделить его непрерывным штрихом. Партия заканчивается, когда нет ни обычного хода, ни спасительного штриха.|Clearing lines charges the pencil. At 100%, choose a kitten on the bed and gently split it with one continuous stroke. The round ends when no placement or pencil move can help.
 Начать новую игру?|Start a new game?
